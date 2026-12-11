@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tailwind CSS</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-950 text-white min-h-screen">
+
+    <!-- Основная секция сайта -->
+    <section class="min-h-screen flex flex-col items-center justify-center px-6 text-center">
+
+        <h1 class="text-6xl font-bold mb-6">
+            Welcome to
+            <span class="text-blue-500">Tailwind CSS</span>
+        </h1>
+
+        <p class="text-gray-400 text-xl max-w-2xl mb-8">
+            Создавай красивые и современные сайты быстро,
+            используя Tailwind CSS.
+        </p>
+
+        <div class="flex gap-4">
+
+            <button class="bg-blue-600 hover:bg-blue-700 px-8 py-4 rounded-xl font-bold transition">
+                Начать работу
+            </button>
+
+            <button class="border border-gray-600 hover:bg-gray-800 px-8 py-4 rounded-xl transition">
+                Подробнее
+            </button>
+
+        </div>
+
+        <!-- Карточки -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-20 max-w-5xl">
+
+            <div class="bg-gray-900 p-8 rounded-2xl border border-gray-800">
+                <h2 class="text-2xl font-bold text-blue-500 mb-4">
+                    Скорость
+                </h2>
+                <p class="text-gray-400">
+                    Создавай сайты быстрее с готовыми CSS-классами.
+                </p>
+            </div>
+
+            <div class="bg-gray-900 p-8 rounded-2xl border border-gray-800">
+                <h2 class="text-2xl font-bold text-purple-500 mb-4">
+                    Дизайн
+                </h2>
+                <p class="text-gray-400">
+                    Создавай стильные и современные интерфейсы.
+                </p>
+            </div>
+
+            <div class="bg-gray-900 p-8 rounded-2xl border border-gray-800">
+                <h2 class="text-2xl font-bold text-green-500 mb-4">
+                    Простота
+                </h2>
+                <p class="text-gray-400">
+                    Используй классы прямо внутри HTML.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Подвал сайта -->
+    <footer class="bg-black py-8 px-6 text-center border-t border-gray-800">
+
+        <h2 class="text-xl font-bold mb-3">
+            Tailwind CSS
+        </h2>
+
+        <p class="text-gray-500">
+            © 2026 Все права защищены
+        </p>
+
+        <p class="text-gray-600 mt-2">
+            Создано с помощью HTML и Tailwind CSS
+        </p>
+
+    </footer>
+
+</body>
+</html>
